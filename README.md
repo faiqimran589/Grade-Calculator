@@ -15,5 +15,5 @@ A simple and user-friendly **Student Grade Calculator** that calculates grades b
 python
 
 
-##Author
+## Author
 Muhammad Faiq Imran

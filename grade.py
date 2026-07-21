@@ -1,15 +1,15 @@
-grades=int(input('Enter your marks:'))
-if grades > 90:
-    print('you got A+ grade')
+grades=int(input('Enter your grades:'))     #taking input from user
+if grades > 90:                             #if-elif-else condition for calculating the grade
+    print('You got A+ grade')
 elif grades > 80 :
-    print('you got A grade')
+    print('You got A grade')
 elif grades > 70 :
-    print('you got B grade')
+    print('You got B grade')
 elif grades > 65 :
-    print('you got C grade')
+    print('You got C grade')
 elif grades > 60 :
-    print('you got D grades')
+    print('You got D grades')
 elif grades > 50 :
-    print('you got E grade')
+    print('You got E grade')
 else:
-    print('you have been failed')
+    print('You have been failed')

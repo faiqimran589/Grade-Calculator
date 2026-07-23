@@ -1,4 +1,7 @@
-grades=int(input('Enter your grades:'))     #taking input from user
+obt_marks=int(input('Enter your otained marks :'))     #taking input from user
+total_marks=int(input('Enter your total marks:'))
+grades=(obt_marks/total_marks)*100
+print(grades)
 if grades > 90:                             #if-elif-else condition for calculating the grade
     print('You got A+ grade')
 elif grades > 80 :
